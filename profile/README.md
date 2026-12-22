@@ -17,7 +17,8 @@ You run the server and choose which accounts to connect. The web client comes wi
 
 ### Find your way around
 
-- **[Backend](https://github.com/Waddleby/backend)** contains the Go services, web client, connector gateway, API contracts, and Compose and Helm deployments.
+- **[Backend](https://github.com/Waddleby/backend)** contains the Go services, connector gateway, API contracts, and Compose and Helm deployments.
+- **[Web app](https://github.com/Waddleby/app-web)** is the browser client for chat, approvals and settings. The backend ships with a released version of it.
 - **[Website](https://github.com/Waddleby/website)** contains the guides and the setup generator, which runs in your browser.
 
 [Try the interactive demo](https://waddleby.app/#tour) · [Contribute](https://github.com/Waddleby/backend/blob/main/CONTRIBUTING.md) · [Report a security issue privately](https://github.com/Waddleby/backend/security/advisories/new)
